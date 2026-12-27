@@ -1,0 +1,12 @@
+{
+  "ucp": {"version": "2026-08-25"},
+  "name": "probe-agent",
+  "capabilities": [
+    {"name": "dev.ucp.shopping.catalog.search", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"},
+    {"name": "dev.ucp.shopping.catalog.lookup", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json"},
+    {"name": "dev.ucp.shopping.cart", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/shopping/cart.json"},
+    {"name": "dev.ucp.shopping.order", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/shopping/order.json"},
+    {"name": "dev.ucp.shopping.checkout", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"},
+    {"name": "dev.ucp.common.ask", "version": "2026-08-25", "schema": "https://ucp.dev/2026-08-25/schemas/common/ask.json"}
+  ]
+}
